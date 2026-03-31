@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Simple Kiddo | Premium Football & Sports Photography</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <div class="navbar" id="navbar">
+    <div class="logo">SK</div>
+    <div class="menu-icon" id="menuIcon"><i class="fas fa-bars"></i></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <section id="home" class="hero">
+    <img class="hero-bg" src="sk.jpg" alt="Football match">
+    <div class="overlay"></div>
+    <div class="particles" id="particlesContainer"></div>
+    <div class="hero-content">
+      <h1>Capturing Football<br>Beyond The Final Whistle</h1>
+      <p>Cinematic storytelling • Raw emotion • Unmatched energy</p>
+      <div class="btn-group">
+        <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+        <a href="#contact" class="btn btn-outline">Book A Session</a>
+      </div>
+    </div>
+    <div class="scroll-indicator"><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <section class="stats-section">
+    <div class="section-header"><h2>Pitch Legacy</h2><p>Numbers that roar</p></div>
+    <div class="stats-grid">
+      <div class="stat-card"><i class="fas fa-futbol fa-2x" style="color:#4caf50;"></i><div class="stat-number" data-target="127">80+</div><h3>Matches Covered</h3></div>
+      <div class="stat-card"><i class="fas fa-user-astronaut fa-2x" style="color:#2196f3;"></i><div class="stat-number" data-target="72">500+</div><h3>Athletes Shot</h3></div>
+      <div class="stat-card"><i class="fas fa-users fa-2x" style="color:#4caf50;"></i><div class="stat-number" data-target="28">15+</div><h3>Clubs Worked</h3></div>
+      <div class="stat-card"><i class="fas fa-calendar-alt fa-2x" style="color:#ffd966;"></i><div class="stat-number" data-target="7">5+</div><h3>Years Experience</h3></div>
+    </div>
+  </section>
+
+<section id="portfolio" class="portfolio">
+  <div class="section-header">
+    <h2>Visual Chronicles</h2>
+    <p>Iconic frames from the beautiful game</p>
+  </div>
+  
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="football">Football</button>
+    <button class="filter-btn" data-filter="matchday">Match Day</button>
+    <button class="filter-btn" data-filter="players">Players</button>
+    <button class="filter-btn" data-filter="portrait">Portraits</button>
+  </div>
+  
+  <div class="masonry-grid" id="masonryGrid">
+    <!-- All images use direct src, no data-src -->
+    <div class="grid-item" data-category="football">
+      <div class="grid-item-inner">
+        <img src="m10.jpg" alt="Game Changer">
+        <div class="image-gradient"></div>
+        <div class="overlay-port">
+          <h4>Game Changer</h4>
+          <p>Match Winning Moment</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="grid-item" data-category="matchday">
+      <div class="grid-item-inner">
+        <img src="m44.jpg" alt="Stadium Roar">
+        <div class="image-gradient"></div>
+        <div class="overlay-port">
+          <h4>Stadium Roar</h4>
+          <p>Electric Atmosphere</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="grid-item" data-category="matchday">
+      <div class="grid-item-inner">
+        <img src="mm76.jpg" alt="Stadium Roar">
+        <div class="image-gradient"></div>
+        <div class="overlay-port">
+          <h4>Stadium Roar</h4>
+          <p>Electric Atmosphere</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="grid-item" data-category="matchday">
+      <div class="grid-item-inner">
+        <img src="m3.jpg" alt="Stadium Roar">
+        <div class="image-gradient"></div>
+        <div class="overlay-port">
+          <h4>Stadium Roar</h4>
+          <p>Electric Atmosphere</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="grid-item" data-category="matchday">
+      <div class="grid-item-inner">
+        <img src="f3.jpg" alt="Stadium Roar">
+        <div class="image-gradient"></div>
+        <div class="overlay-port">
+          <h4>Stadium Roar</h4>
+          <p>Electric Atmosphere</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="grid-item" data-category="matchday">
+      <div class="grid-item-inner">
+        <img src="c1.jpg" alt="Stadium Roar">
+        <div class="image-gradient"></div>
+        <div class="overlay-port">
+          <h4>Stadium Roar</h4>
+          <p>Electric Atmosphere</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="grid-item" data-category="matchday">
+      <div class="grid-item-inner">
+        <img src="m99.jpg" alt="Stadium Roar">
+        <div class="image-gradient"></div>
+        <div class="overlay-port">
+          <h4>Stadium Roar</h4>
+          <p>Electric Atmosphere</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="grid-item" data-category="players">
+      <div class="grid-item-inner">
+        <img src="m66.jpg" alt="Victory Cry">
+        <div class="image-gradient"></div>
+        <div class="overlay-port">
+          <h4>Victory Cry</h4>
+          <p>Unforgettable Celebration</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Add more grid items with direct src attributes -->
+  </div>
+</section>
+
+  <section id="services" class="services">
+    <div class="section-header"><h2>Premium Services</h2><p>Tailored sports media</p></div>
+    <div class="services-grid">
+      <div class="service-card"><i class="fas fa-camera-retro fa-2x" style="color:#4caf50;"></i><h3>Match Day Coverage</h3><p>Full-game action, tactical moments</p></div>
+      <div class="service-card"><i class="fas fa-portrait fa-2x" style="color:#2196f3;"></i><h3>Player Portraits</h3><p>Heroic, branding-ready portraits</p></div>
+      <div class="service-card"><i class="fas fa-video fa-2x" style="color:#4caf50;"></i><h3>Videography</h3><p>Cinematic match recaps & hype reels</p></div>
+      <div class="service-card"><i class="fas fa-calendar-check fa-2x" style="color:#4caf50;"></i><h3>Event Photography</h3><p>Tournaments, academies, launches</p></div>
+      <div class="service-card"><i class="fab fa-instagram fa-2x" style="color:#2196f3;"></i><h3>Social Sports Content</h3><p>Engaging short-form visual stories</p></div>
+    </div>
+  </section>
+
+<section id="testimonials" class="testimonials">
+  <div class="section-header">
+    <h2>Voices from the pitch</h2>
+    <p>Trusted by football professionals worldwide</p>
+  </div>
+  
+  <div class="testimonials-grid">
+    <!-- Testimonial 1 -->
+    <div class="testimonial-card">
+      <div class="testimonial-rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <div class="testimonial-avatar">
+        <div class="avatar-icon">
+          <i class="fas fa-quote-right"></i>
+        </div>
+      </div>
+      <p class="testimonial-text">"Kiddo's energy is unmatched. He turned our match into a cinematic masterpiece. Every moment captured perfectly."</p>
+      <h4 class="testimonial-name">Coach James</h4>
+      <p class="testimonial-role">Head Coach, City FC</p>
+      <div class="testimonial-match">
+        <i class="fas fa-futbol"></i>
+        <span>Championship Final 2024</span>
+      </div>
+    </div>
+    
+    <!-- Testimonial 2 -->
+    <div class="testimonial-card">
+      <div class="testimonial-rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <div class="testimonial-avatar">
+        <div class="avatar-icon">
+          <i class="fas fa-quote-right"></i>
+        </div>
+      </div>
+      <p class="testimonial-text">"Incredible eye for the decisive moment. Our players felt like superstars. The photos are world-class."</p>
+      <h4 class="testimonial-name">Sarah M.</h4>
+      <p class="testimonial-role">Professional Athlete</p>
+      <div class="testimonial-match">
+        <i class="fas fa-camera"></i>
+        <span>Player Portrait Session</span>
+      </div>
+    </div>
+    
+    <!-- Testimonial 3 -->
+    <div class="testimonial-card">
+      <div class="testimonial-rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <div class="testimonial-avatar">
+        <div class="avatar-icon">
+          <i class="fas fa-quote-right"></i>
+        </div>
+      </div>
+      <p class="testimonial-text">"Best football photographer we've worked with. Professional, creative, and delivers exceptional results every time."</p>
+      <h4 class="testimonial-name">David</h4>
+      <p class="testimonial-role">Club Director, Bentiu United</p>
+      <div class="testimonial-match">
+        <i class="fas fa-trophy"></i>
+        <span>Season Coverage 2024/25</span>
+      </div>
+    </div>
+  </div>
+  
+  <!-- View More Link -->
+  <div class="testimonials-footer">
+    <a href="#" class="view-more">
+      <span>Read more success stories</span>
+      <i class="fas fa-arrow-right"></i>
+    </a>
+  </div>
+</section>
+
+  <section class="cta-modern">
+  <div class="cta-modern-container">
+    <!-- Left Side - Content -->
+    <div class="cta-content">
+      <div class="cta-tag">
+        <i class="fas fa-crown"></i>
+        Premium Sports Photography
+      </div>
+      
+      <h2>Ready to Create <span class="highlight">Legacy</span>?</h2>
+      <p class="cta-description">Let's capture your story — frame by frame. Book your session and get:</p>
+      
+      <ul class="cta-benefits">
+        <li>
+          <i class="fas fa-check-circle"></i>
+          <div>
+            <strong>Same-Day Digital Gallery</strong>
+            <span>Get your photos within 24 hours</span>
+          </div>
+        </li>
+        <li>
+          <i class="fas fa-check-circle"></i>
+          <div>
+            <strong>Professional Editing</strong>
+            <span>Cinematic color grading & retouching</span>
+          </div>
+        </li>
+        <li>
+          <i class="fas fa-check-circle"></i>
+          <div>
+            <strong>Full Commercial Rights</strong>
+            <span>Use photos for branding & social media</span>
+          </div>
+        </li>
+        <li>
+          <i class="fas fa-check-circle"></i>
+          <div>
+            <strong>Free Consultation Call</strong>
+            <span>Discuss your vision before booking</span>
+          </div>
+        </li>
+      </ul>
+      
+      <!-- Testimonial Mini -->
+      <div class="cta-mini-testimonial">
+        <div class="mini-avatar">
+          <i class="fas fa-quote-left"></i>
+        </div>
+        <div class="mini-text">
+          <p>"Absolutely incredible work! Captured every crucial moment perfectly."</p>
+          <div class="mini-author">
+            <strong>Coach James</strong>
+            <div class="mini-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Right Side - Booking Card -->
+    <div class="cta-booking-card">
+      <div class="card-header">
+        <h3>Book Your Session</h3>
+        <p>Choose your package</p>
+      </div>
+      
+      <div class="pricing-options">
+        <div class="pricing-option active">
+          <div class="option-header">
+            <span class="option-name">Match Day Coverage</span>
+            <span class="option-price"></span>
+          </div>
+          <p>Full match coverage + 50 edited photos</p>
+        </div>
+        
+        <div class="pricing-option">
+          <div class="option-header">
+            <span class="option-name">Player Portraits</span>
+            <span class="option-price"></span>
+          </div>
+          <p>Professional studio-style portraits + 20 edited photos</p>
+        </div>
+        
+        <div class="pricing-option">
+          <div class="option-header">
+            <span class="option-name">Season Package</span>
+            <span class="option-price"></span>
+            <span class="option-popular">Popular</span>
+          </div>
+          <p>5 matches + team portraits + highlight reel</p>
+        </div>
+      </div>
+      
+      <form class="quick-booking-form">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-row">
+          <select required>
+            <option value="">Select Package</option>
+            <option>Match Day Coverage</option>
+            <option>Player Portraits</option>
+            <option>Season Package</option>
+          </select>
+          <input type="text" placeholder="Preferred Date">
+        </div>
+        <button type="submit" class="btn-submit">
+          <i class="fas fa-calendar-alt"></i>
+          Request Booking
+          <span>Free Consultation</span>
+        </button>
+      </form>
+      
+      <p class="booking-note">
+        <i class="fas fa-lock"></i>
+        No payment required upfront. We'll confirm availability first.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="section-header">
+    <h2>Get in touch</h2>
+    <p>Let's bring your vision to life — reach out through any channel below</p>
+  </div>
+  
+  <div class="contact-wrapper">
+    <!-- Left Side - Contact Form -->
+    <div class="contact-form-container">
+      <div class="form-header">
+        <h3>Send a Message</h3>
+        <p>Fill out the form and I'll get back to you within 24 hours</p>
+      </div>
+      
+      <form class="contact-form" id="contactForm">
+        <div class="input-group">
+          <div class="input-icon">
+            <i class="fas fa-user"></i>
+          </div>
+          <input type="text" placeholder="Full Name" id="name" required>
+        </div>
+        
+        <div class="input-group">
+          <div class="input-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <input type="email" placeholder="Email Address" id="email" required>
+        </div>
+        
+        <div class="input-group">
+          <div class="input-icon">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <input type="tel" placeholder="Phone Number (Optional)">
+        </div>
+        
+        <div class="input-group">
+          <div class="input-icon">
+            <i class="fas fa-calendar-alt"></i>
+          </div>
+          <input type="text" placeholder="Event/Match Date (Optional)">
+        </div>
+        
+        <div class="input-group textarea-group">
+          <div class="input-icon">
+            <i class="fas fa-comment"></i>
+          </div>
+          <textarea rows="4" placeholder="Tell me about your match, session, or photography needs..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit-contact">
+          <span>Send Message</span>
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </form>
+      
+      <div class="form-footer">
+        <i class="fas fa-shield-alt"></i>
+        <span>Your information is safe. I never share your data.</span>
+      </div>
+    </div>
+    
+    <!-- Right Side - Contact Info & Social Channels -->
+    <div class="contact-info-container">
+      <!-- Quick Contact Card -->
+      <div class="quick-contact">
+        <h3>Quick Contact</h3>
+        <div class="contact-methods">
+          <a href="https://wa.me/441234567890" class="contact-method whatsapp" target="_blank">
+            <div class="method-icon">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="method-details">
+              <span class="method-label">WhatsApp</span>
+              <span class="method-value">+211 9XX XXX XXX</span>
+              <span class="method-response">Response within 1 hour</span>
+            </div>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          
+          <a href="tel:+441234567890" class="contact-method call">
+            <div class="method-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="method-details">
+              <span class="method-label">Call Direct</span>
+              <span class="method-value">+211 9XX XXX XXX</span>
+              <span class="method-response">Mon-Sun, 9am-6pm</span>
+            </div>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          
+          <a href="mailto:hello@simplekiddo.com" class="contact-method email">
+            <div class="method-icon">
+              <i class="far fa-envelope"></i>
+            </div>
+            <div class="method-details">
+              <span class="method-label">Email</span>
+              <span class="method-value">hello@simplekiddo.com</span>
+              <span class="method-response">Reply within 24 hours</span>
+            </div>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Social Media Channels -->
+      <div class="social-channels">
+        <h3>Connect on Social Media</h3>
+        <div class="social-grid">
+          <a href="https://instagram.com/simplekiddo" class="social-card instagram" target="_blank">
+            <div class="social-icon">
+              <i class="fab fa-instagram"></i>
+            </div>
+            <div class="social-info">
+              <span class="social-platform">Instagram</span>
+              <span class="social-handle">@simplekiddo</span>
+              <span class="social-stats">5.2K followers</span>
+            </div>
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          
+          <a href="https://facebook.com/simplekiddo" class="social-card facebook" target="_blank">
+            <div class="social-icon">
+              <i class="fab fa-facebook-f"></i>
+            </div>
+            <div class="social-info">
+              <span class="social-platform">Facebook</span>
+              <span class="social-handle">Simple Kiddo</span>
+              <span class="social-stats">3.8K likes</span>
+            </div>
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          
+          <a href="https://twitter.com/simplekiddo" class="social-card twitter" target="_blank">
+            <div class="social-icon">
+              <i class="fab fa-twitter"></i>
+            </div>
+            <div class="social-info">
+              <span class="social-platform">Twitter/X</span>
+              <span class="social-handle">@simplekiddo</span>
+              <span class="social-stats">1.2K followers</span>
+            </div>
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          
+          <a href="https://tiktok.com/@simplekiddo" class="social-card tiktok" target="_blank">
+            <div class="social-icon">
+              <i class="fab fa-tiktok"></i>
+            </div>
+            <div class="social-info">
+              <span class="social-platform">TikTok</span>
+              <span class="social-handle">@simplekiddo</span>
+              <span class="social-stats">10.5K views</span>
+            </div>
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          
+          <a href="https://youtube.com/@simplekiddo" class="social-card youtube" target="_blank">
+            <div class="social-icon">
+              <i class="fab fa-youtube"></i>
+            </div>
+            <div class="social-info">
+              <span class="social-platform">YouTube</span>
+              <span class="social-handle">Simple Kiddo</span>
+              <span class="social-stats">Match Highlights</span>
+            </div>
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          
+          <a href="https://linkedin.com/company/simplekiddo" class="social-card linkedin" target="_blank">
+            <div class="social-icon">
+              <i class="fab fa-linkedin-in"></i>
+            </div>
+            <div class="social-info">
+              <span class="social-platform">LinkedIn</span>
+              <span class="social-handle">Simple Kiddo</span>
+              <span class="social-stats">Business Inquiries</span>
+            </div>
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Business Hours -->
+      <div class="business-hours">
+        <div class="hours-icon">
+          <i class="far fa-clock"></i>
+        </div>
+        <div class="hours-info">
+          <h4>Business Hours</h4>
+          <div class="hours-list">
+            <span>Monday - Friday:</span>
+            <strong>9:00 AM - 6:00 PM</strong>
+          </div>
+          <div class="hours-list">
+            <span>Saturday:</span>
+            <strong>10:00 AM - 4:00 PM</strong>
+          </div>
+          <div class="hours-list">
+            <span>Sunday:</span>
+            <strong>Closed (Match days only)</strong>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Location Map Preview -->
+      <div class="location-preview">
+        <div class="location-icon">
+          <i class="fas fa-map-marker-alt"></i>
+        </div>
+        <div class="location-info">
+          <h4>Based in Juba, South Sudan</h4>
+          <p>Available for matches and sessions</p>
+          <a href="#" class="location-link">
+            <span>Get Directions</span>
+            <i class="fas fa-map-pin"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <div class="logo" style="margin-bottom: 1rem;">SIMPLE KIDDO</div>
+    <p>© 2025 — Cinematic Football Photography. All rights reserved.</p>
+    <p> BUILT BY YAK TECHNOLOGIES</p>
+  </footer>
+  <div class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
